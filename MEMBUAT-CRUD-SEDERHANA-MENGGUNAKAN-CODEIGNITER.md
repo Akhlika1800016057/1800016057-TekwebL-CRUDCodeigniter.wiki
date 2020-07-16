@@ -2,7 +2,12 @@
 
 Pada pertemuan kali ini kita akan membuat aplikasi CRUD sederhana, dengan melanjutkan tugas sebelumnya yaitu form login. 
 CRUD sendiri merupakan singkatan dari Create, Read, Update dan Delete. Jadi project yang akan dibuat kali ini mengandung semua komponen CRUD diatas. Pertama yang akan kita buat yaitu Read.
-Sebelumnya, buat database terlebih dahulu pada Mysql, kemudian koneksikan database dengan kode pada framework CI4 dengan memasukkan alamat dari database kedalam salah satu file yaitu file Database.php. kemudian isi seperti gambar dibawah ini
+Jangan lupa, sebelum membuat tugas menggunakan codeigniter ini, aktifkan xampp terlebih dahulu
+
+![image](https://user-images.githubusercontent.com/62317429/87643478-cad2e380-c6ff-11ea-94bd-4aaba041015e.png)
+
+
+pertama, buat database terlebih dahulu pada Mysql, kemudian koneksikan database dengan kode pada framework CI4 dengan memasukkan alamat dari database kedalam salah satu file yaitu file Database.php. kemudian isi seperti gambar dibawah ini
 
 ![1](https://user-images.githubusercontent.com/62317429/87631773-ed0f3600-c6ec-11ea-8c17-dbdc43df28a7.jpg)
 
