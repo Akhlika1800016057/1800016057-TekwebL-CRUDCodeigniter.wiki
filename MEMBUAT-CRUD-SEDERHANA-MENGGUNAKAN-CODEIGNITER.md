@@ -12,7 +12,7 @@ pertama, buat database terlebih dahulu pada Mysql, kemudian koneksikan database 
 ![1](https://user-images.githubusercontent.com/62317429/87631773-ed0f3600-c6ec-11ea-8c17-dbdc43df28a7.jpg)
 
 
-Isi hostname dengan nama host, username, password dikosongkan kemudian isikan nama database sesuai dengan database yang sudah dibuat. Jika sudah maka buat tabel agar dapat dibaca atau dilihat melalui link localhost:8080. Pastikan tabel yang akan dimunculkan sesuai dengan tabel dari database yang sudah di koneksikan. Sehingga akan menjadi seperti gambar dibawah ini. 
+Isi hostname dengan nama host,isi username dengan nama username, password dikosongkan kemudian isikan nama database sesuai dengan database yang sudah dibuat. Jika sudah maka buat tabel agar dapat dibaca atau dilihat melalui link localhost:8080. Pastikan tabel yang akan dimunculkan sesuai dengan tabel dari database yang sudah di koneksikan. Sehingga akan menjadi seperti gambar dibawah ini. 
 
 ![2](https://user-images.githubusercontent.com/62317429/87631776-eed8f980-c6ec-11ea-8a77-e9b35b8a09e1.jpg)
 
